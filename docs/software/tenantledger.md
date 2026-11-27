@@ -2,7 +2,7 @@
 
 Mit tenantLedger wertest du Mieterstrom-, Wohnungs- oder Mieterabrechnungen technisch aus. Du ordnest Verbrauchswerte, Zähler und Preisbestandteile strukturiert zu und behältst PDF-Unterlagen nachvollziehbar im Blick; die rechtliche Prüfung bleibt separat.
 
-Dokumentierter Softwarestand: **tenantLedger 0.1.8**
+Dokumentierter Softwarestand: **tenantLedger 0.1.12** · Ansichten geprüft am 27.11.2026.
 
 ## Zugriff
 
@@ -64,6 +64,6 @@ Die Verwaltungsansicht dient zum Prüfen und Pflegen der fachlichen Grundlage f�
 
 ### Abrechnung und PDF-Vorschau
 
-Die Abrechnungsansicht zeigt Monatsauswertung, Summen, Preisfluss und PDF-Vorschau. Hier werden die gepflegten Zuordnungen angewendet und die Werte für Betreiberübersicht sowie Mieterabrechnungen kontrolliert.
+Die Abrechnungsansicht stellt den Zuordnungsbaum den Monatskennzahlen und der PV-/Netzaufteilung gegenüber. Darunter folgen die Wohnungsabrechnungen und die PDF-Vorschau. Personenbezogene Angaben sind in den Screenshots ausgeblendet.
 
-![tenantLedger Abrechnung mit Preisfluss und PDF-Vorschau](../assets/images/ui-tenantledger-billing.png)
+![tenantLedger 0.1.12 mit Zuordnungsbaum, Monatskennzahlen und PV-/Netzaufteilung](../assets/images/ui-tenantledger-billing.png)

@@ -2,7 +2,7 @@
 
 Die KNX Bridge verbindet ausgewählte evcc-Datenpunkte mit KNX-Gruppenadressen. Damit können beispielsweise Energie- und Ladeinformationen aus evcc in einer bestehenden KNX-Visualisierung oder Gebäudelogik verwendet werden.
 
-Dokumentierter Softwarestand: **KNX Bridge 0.1.2**
+Dokumentierter Softwarestand: **KNX Bridge 0.1.4** · Ansichten geprüft am 27.11.2026.
 
 ## Voraussetzungen
 
@@ -112,3 +112,9 @@ Die Datei sollte über den vorgesehenen eHive-Backup-Prozess gesichert werden. Z
 
 Die KNX Bridge ordnet Werte zwischen evcc und KNX zu. Der [KNX Logger](knx-logger.md) zeichnet vorhandene KNX-Telegramme auf und stellt sie als Zeitreihen dar. Für reine Analyse und Langzeitaufzeichnung ist der Logger vorgesehen.
 
+
+## Oberfläche
+
+Die aktuelle Oberfläche trennt **Verbindungen**, **Mapping** und **Status**. Im Verbindungsbereich werden KNX/IP-Gateway, Port, physikalische Adresse und Zeitparameter geprüft.
+
+![KNX Bridge – aktueller installierter Softwarestand](../assets/images/ui-knx-bridge-main.png)

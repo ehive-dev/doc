@@ -2,6 +2,8 @@
 
 ioManager zeigt den aktuellen Zustand und den Verlauf der Digitaleingänge **DI1** und **DI2**. Beide Eingänge lassen sich unabhängig überwachen und über eine HTTP-Schnittstelle auslesen.
 
+Dokumentierter Softwarestand: **ioManager 1.1.3** · Ansichten geprüft am 27.11.2026.
+
 Typische Anwendungen sind Relaiskontakte, Betriebs- und Störmeldungen sowie externe Steuersignale. Anschlusshinweise stehen unter [Digitale Eingänge](../hardware/connectors.md#digitale-eingange-di1-und-di2).
 
 ## Zugriff
@@ -130,6 +132,8 @@ Die Angaben zu `value` beziehen sich hier auf `/api/gpio` ohne Eingangsauswahl.
 - **HTTP 404 oder „unknown app“:** Proxy-Pfad und Groß-/Kleinschreibung von `ioManager` prüfen.
 - **Diagramm ohne Daten:** Eingang und Zeitraum prüfen, Kontakt schalten und Ansicht neu laden.
 
-## Screenshot
+## Oberfläche
 
-![ioManager Statusanzeige und Signalverlauf](../assets/images/ui-iomanager-main.png)
+Die aktuelle Ansicht zeigt DI1 und DI2 mit jeweils eigenem Zustand. Der gemeinsame Verlauf lässt sich für 24 Stunden oder sieben Tage anzeigen und als CSV exportieren.
+
+![ioManager 1.1.3 mit DI1, DI2 und gemeinsamem Signalverlauf](../assets/images/ui-iomanager-main.png)

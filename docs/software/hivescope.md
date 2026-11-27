@@ -2,7 +2,7 @@
 
 Mit HiveScope verschaffst du dir einen Überblick über Geräte im lokalen Netzwerk. Die App sucht erreichbare IPv4-Geräte, sammelt verfügbare Geräteinformationen, zeigt offene Standarddienste und unterstützt bei der Suche nach möglicher evcc-kompatibler Hardware.
 
-Dokumentierter Softwarestand: **HiveScope 1.3.5**
+Dokumentierter Softwarestand: **HiveScope 1.3.6** · Ansichten geprüft am 27.11.2026.
 
 ## Zugriff
 
@@ -140,6 +140,6 @@ HiveScope liest bei dieser Erkennung keine Betriebsregister aus und verändert k
 
 ## Oberfläche
 
-Die Hauptansicht kombiniert Netzwerksuche, animiertes Radar, Gerätefilter und die gezielte Portprüfung. Im Beispiel wurden 32 Geräte gefunden; fünf davon tragen einen EVCC-Hinweis. Erkannte Template-Kandidaten werden direkt neben dem grünen Blitz angezeigt.
+Die aktuelle Hauptansicht gliedert sich in Netzwerksuche, gefundene Geräte und gezielte Portprüfung. Der Screenshot zeigt den Ausgangszustand vor einem Scan. Nach einem Scan stehen Gerätefilter sowie Kachel- und Listenansicht zur Verfügung.
 
-![HiveScope mit Radar, Geräteliste, EVCC-Hinweisen und Portprüfung](../assets/images/ui-hivescope-main.webp)
+![HiveScope 1.3.6 mit Netzwerksuche, Geräteübersicht und Portprüfung](../assets/images/ui-hivescope-main.png)

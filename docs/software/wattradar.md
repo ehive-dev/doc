@@ -2,6 +2,8 @@
 
 Mit WattRadar prüfst du Energieflüsse und Messwerte im zeitlichen Verlauf. WattRadar zeigt Erzeugung, Verbrauch, Netzbezug, Einspeisung, Batterie und Ladevorgänge aus der vorkonfigurierten evcc‑Datenbank (z. B. InfluxDB); für Endanwender ist **keine Konfiguration** nötig.
 
+Dokumentierter Softwarestand: **WattRadar 0.4.10** · Ansichten geprüft am 27.11.2026.
+
 !!! warning "Lokale evcc-InfluxDB nicht abkoppeln"
     WattRadar ist auf die lokale InfluxDB-Datenquelle von evcc angewiesen. Wird diese Datenbank von evcc getrennt, deaktiviert oder entfernt, erhält WattRadar keine Messwerte mehr und funktioniert nicht mehr. Die lokale evcc-InfluxDB-Anbindung muss deshalb bestehen bleiben.
 

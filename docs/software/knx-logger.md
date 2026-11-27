@@ -2,7 +2,7 @@
 
 Der KNX Logger zeichnet KNX-Telegramme lokal auf eHive One auf und stellt ausgewählte Gruppenadressen als Zeitreihen dar. Gruppenadressen, Namen, Hierarchie und Datenpunkttypen können aus einem ETS-XML-Export übernommen werden.
 
-Dokumentierter Softwarestand: **KNX Logger 0.6.6**
+Dokumentierter Softwarestand: **KNX Logger 0.6.9** · Ansichten geprüft am 27.11.2026.
 
 !!! info "Beta-Stand"
     Der KNX Logger wird abhängig vom SmartHub- und Systemstand angeboten. Oberfläche und Funktionsumfang können sich während der Beta-Phase noch ändern.
@@ -126,3 +126,9 @@ Der KNX Logger kann eine gezielt bereitgestellte WireGuard-Konfiguration verwend
 
 Der KNX Logger beobachtet, speichert und visualisiert vorhandene KNX-Telegramme. Die [KNX Bridge](knx-bridge.md) ordnet dagegen ausgewählte evcc-Datenpunkte KNX-Gruppenadressen zu und kann geeignete Datenwege aktiv übertragen.
 
+
+## Oberfläche
+
+Der Bereich **Einstellungen** bündelt KNX/IP-Verbindung und Aufzeichnungsspeicher. **Trends** und **Datenpunkte** sind separat erreichbar. Interne Verbindungs- und Speicherangaben sind in der Abbildung ausgeblendet.
+
+![KNX Logger 0.6.9 – Einstellungen ohne interne Verbindungsdaten](../assets/images/ui-knx-logger-main.png)

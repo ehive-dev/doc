@@ -2,7 +2,7 @@
 
 Mit chargeLedger wertest und dokumentierst du Ladevorgänge je Fahrzeug und Monat. Die App liest Ladedaten aus evcc, berechnet die Kosten nach dem gewählten Modell und erzeugt ein PDF für die Monatsabrechnung.
 
-Dokumentierter Softwarestand: **chargeLedger 0.2.39**
+Dokumentierter Softwarestand: **chargeLedger 0.2.47** · Ansichten geprüft am 27.11.2026.
 
 ## Zugriff
 
@@ -139,6 +139,6 @@ Wichtiges Verhalten:
 
 ## Screenshots
 
-Die Hauptansicht kombiniert Fahrzeug- und Monatsauswahl mit der PDF-Vorschau. Die Aktionen für Drucken, Download, E-Mail und Archivierung sitzen direkt an der Vorschau.
+Die aktuelle Hauptansicht zeigt Fahrzeug und Monat, Tarifschalter, Fahrer-/Kennzeichenfelder und Grundgebühr. Druck, Download, E-Mail und Archivierung sitzen über der PDF-Vorschau. Die Abbildung konzentriert sich auf Auswahl und Aktionen; personenbezogene Eingabefelder sind ausgeblendet.
 
-![chargeLedger Monatsabrechnung mit PDF-Vorschau](../assets/images/ui-chargeledger-main.png)
+![chargeLedger 0.2.47 mit Fahrzeug, Monat, Tarifschaltern und Abrechnungsaktionen](../assets/images/ui-chargeledger-main.png)

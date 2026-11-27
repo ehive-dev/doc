@@ -12,7 +12,7 @@ eHive One kann Open-Source-Komponenten enthalten. Nutzungsrechte und Pflichten e
 | WattRadar | `projektstandabhängig` | `offen` | `intern/projektstandabhängig` | `offen` |
 | ioManager | `projektstandabhängig` | `offen` | `intern/projektstandabhängig` | `offen` |
 | Tunnel Manager | `projektstandabhängig` | `offen` | `intern/projektstandabhängig` | `offen` |
-| Weitere Apps (z. B. evcc, Home Assistant, Node-RED, Grafana) | `projektstandabhängig` | `offen` | `upstream` | `offen` |
+| Weitere Apps (z. B. evcc, Node-RED, Grafana) | `projektstandabhängig` | `offen` | `upstream` | `offen` |
 
 ## Bei Weitergabe beachten
 

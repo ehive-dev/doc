@@ -2,6 +2,8 @@
 
 Mit dem Tunnel Manager richtest du einen geschützten Remote-Zugriff auf die Weboberflächen des eHive One ein. Er erzeugt eine gerätebezogene Adresse, schützt den Zugriff per Passwort und stellt QR-Codes sowie temporäre Zugänge bereit.
 
+Dokumentierter Softwarestand: **Tunnel Manager 0.9.29** · Ansichten geprüft am 27.11.2026.
+
 - Veröffentlicht **nur Web-UIs**.
 - Der Zugriff erfolgt über eine **seriennummernbasierte Subdomain** plus persönlichen **Hash**.
 - SSH-Zugriffe sind nur für Servicefälle vorgesehen und müssen gezielt aktiviert und wieder deaktiviert werden.
@@ -27,6 +29,8 @@ Das Dashboard zeigt Tunnelstatus, Domain- bzw. Hash-Feld, QR-Code und Statusmeld
 
 ![Tunnel Manager Dashboard mit Tunnelstatus und QR-Code](../assets/images/ui-tunnelmanager-dashboard.png)
 
+Zugangs-Hash und QR-Code sind in der Abbildung ausgeblendet.
+
 ### 2. Hash neu erzeugen
 
 Wenn eine URL weitergegeben wurde oder du den Zugriff rotieren willst:
@@ -40,6 +44,8 @@ Wenn eine URL weitergegeben wurde oder du den Zugriff rotieren willst:
 Der Tunnel Manager kann das Basic-Auth-Passwort des veröffentlichten Webzugriffs ändern. Die Änderung wird in der lokalen Konfiguration gespeichert und in die Caddy-Konfiguration übernommen.
 
 Der Einstellungsdialog dient zur Vergabe des Passworts für den veröffentlichten Webzugriff. Nach dem Speichern ist dieses Passwort für den Zugriff über den Tunnel maßgeblich; Standard- oder Übergangspasswörter sollten nicht im produktiven Betrieb bleiben.
+
+Der aktuelle Einstellungsdialog enthält zusätzlich die **Tunnelregistrierung**. **Dieses Gerät neu registrieren** erstellt neue Tunnel-Zugangsdaten; Hash und öffentliche Adresse bleiben laut Dialog unverändert. Aktive Service- oder SSH-Zugänge müssen vorher beendet werden.
 
 ![Tunnel Manager Passwortdialog für den Remote-Zugriff](../assets/images/ui-tunnelmanager-password.png)
 

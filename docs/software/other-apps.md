@@ -11,16 +11,14 @@ Diese Endanwender-Doku beschreibt die wichtigsten eHive-Tools. Für Dritt-UIs un
 - **[KNX Bridge](knx-bridge.md)** verbindet ausgewählte evcc-Datenpunkte mit KNX-Gruppenadressen.
 - **[KNX Logger](knx-logger.md)** importiert ETS-Gruppenadressen, zeichnet KNX-Telegramme lokal auf und stellt Zeitreihen zur Auswertung bereit.
 
-Die Tools erscheinen zunächst im App Store. Erst nach erfolgreicher Installation und Start zeigt SmartHub sie als verfügbare App an. Installation und Deinstallation wurden mit SmartHub `1.1.55` auch über einen Seiten-Neuladevorgang hinweg geprüft.
+Die Tools erscheinen zunächst im App Store. Erst nach erfolgreicher Installation und Start zeigt SmartHub sie als verfügbare App an. Die Aktionen und der Installationsstatus sind im aktuellen App Store sichtbar.
 
 ## Typische Dritt- oder Zusatzkomponenten
 
 - evcc
-- Home Assistant
 - Node-RED
+- ioBroker
 - Grafana
-- Webmin
-- Homebridge
 
 ## Hinweise
 
@@ -28,3 +26,9 @@ Die Tools erscheinen zunächst im App Store. Erst nach erfolgreicher Installatio
 - Nicht installierte oder nicht aktivierte Apps werden in SmartHub nicht als laufende App erwartet.
 - Verfügbarkeit, Funktionsumfang und möglicher Beta-Status hängen vom installierten SmartHub- und App-Stand ab. Hinweise in der jeweiligen App und Dokumentation beachten.
 - Für Dritt-Hardware, externe Dienste und Fremdanlagen gelten die Hinweise unter *Rechtliches -> Garantie und Haftung*.
+
+## HiveBus-Oberfläche
+
+HiveBus 0.3.1 bündelt Modbus-Suche, Geräteprüfung, Registerlesen und einen getrennten Bereich für bestätigte Schreibzugriffe. Die Abbildung zeigt die Oberfläche vor einer Geräteprüfung; für die Aufnahme wurden keine Register geschrieben.
+
+![HiveBus 0.3.1 – Modbus TCP und RTU prüfen](../assets/images/ui-hivebus-main.png)

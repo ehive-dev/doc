@@ -70,7 +70,7 @@ Für die Verlaufs- und Exportabfragen kann `input=di1` verwendet werden. Ohne Au
 
 ## evcc HEMS
 
-Wenn evcc auf demselben eHive läuft, kann ein Eingang als HEMS-Limit eingebunden werden.
+evcc und ioManager laufen auf dem eHive immer auf demselben System. Ein Eingang kann daher lokal als HEMS-Limit in evcc eingebunden werden.
 
 ### DI1: bestehende Konfiguration
 

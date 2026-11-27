@@ -16,7 +16,7 @@ Wenn `ehiveone.local` nicht funktioniert:
 
 ## evcc mit ioManager
 
-Wenn evcc und ioManager auf demselben eHive laufen, wird der ioManager-Kontakt in evcc lokal eingebunden. Die API-URL für die HEMS-Konfiguration lautet:
+evcc und ioManager laufen auf dem eHive immer auf demselben System. Der ioManager-Kontakt wird deshalb in evcc lokal eingebunden. Die API-URL für die HEMS-Konfiguration lautet:
 
 `http://localhost:3000/api/gpio`
 

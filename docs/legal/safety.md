@@ -14,11 +14,17 @@
 
 ## Passwörter, Zugriff und Firewall
 
-- Default-Passwörter nach Inbetriebnahme ändern.
-- Remote-Zugriff nur gezielt aktivieren und nach Bedarf wieder deaktivieren.
-- eHive One darf in kritischer Infrastruktur oder produktiven Unternehmensnetzen nur mit geeigneter Firewall bzw. Netzwerksegmentierung betrieben werden.
-- Die Einbindung in kritische Infrastruktur muss vor Inbetriebnahme mit der zuständigen IT-/OT-Administration bzw. dem Betreiber abgestimmt werden.
-- Netzwerkfreigaben, Ports, Routing und Remote-Zugriffe auf das notwendige Minimum beschränken.
+**Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit auf den Einsatz abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Ein Tunnel ersetzt weder eine Firewall noch die erforderlichen Schutzmaßnahmen.**
+
+- Firewall-Regeln nach dem Prinzip „standardmäßig sperren, nur erforderliche Verbindungen freigeben“ einrichten und prüfen.
+- Netzwerkzugriffe auf die benötigten Geräte, Dienste und Ports begrenzen; bei Bedarf getrennte Netzsegmente bzw. VLANs verwenden.
+- Keine pauschalen Portfreigaben oder direkten Freigaben von App-Ports ins Internet einrichten.
+- Individuelle, starke Passwörter und angemessene Zugriffsrechte verwenden; Links und QR-Codes vertraulich behandeln.
+- Remote-Zugriffe nur bei Bedarf und zeitlich begrenzt aktivieren; temporäre Zugänge danach entfernen.
+- Sicherheitsupdates einspielen und Firewall-Regeln, Freigaben und Zugänge regelmäßig prüfen.
+- Das Schutzkonzept vor Inbetriebnahme mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abstimmen und dokumentieren.
+
+Für Schäden im Zusammenhang mit der Nutzung des Tunnels bzw. Remote-Zugriffs wird, soweit gesetzlich zulässig, keine Haftung übernommen. Die gesetzlichen Ausnahmen und die Haftung bei wesentlichen Vertragspflichten stehen unter [Tunnel und Remote-Zugriff: Haftung](warranty-liability.md#tunnel-und-remote-zugriff-haftung).
 
 ## Dritt-Hardware und Inbetriebnahme
 

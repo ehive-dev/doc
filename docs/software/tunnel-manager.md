@@ -54,16 +54,25 @@ Der Dialog für den temporären Service-Zugang nimmt E-Mail-Adresse und Laufzeit
 
 ![Tunnel Manager Dialog für temporären Service-Zugang](../assets/images/ui-tunnelmanager-service-access.png)
 
-## Sicherheit
+## Sicherheit: Firewall zwingend erforderlich
 
-- Default-Passwörter ändern.
-- Remote-Zugriff nur aktiv lassen, wenn er benötigt wird.
-- Links/QR-Codes nicht öffentlich teilen.
-- Temporäre Zugänge nach Abschluss des Servicefalls entfernen.
-- Bei Einsatz in kritischer Infrastruktur oder produktiven Unternehmensnetzen muss eHive One über eine Firewall bzw. geeignete Netzwerksegmentierung abgesichert werden.
-- Remote-Zugriff und Firewall-Regeln müssen vor Aktivierung mit der zuständigen IT-/OT-Administration bzw. dem Betreiber abgestimmt werden.
+**Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit auf den Einsatz abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Ein Tunnel ersetzt weder eine Firewall noch die erforderlichen Schutzmaßnahmen.**
 
-Für Schäden durch unsachgemäße Freigaben, fehlende Firewall, fehlende Netzwerksegmentierung oder nicht abgestimmte Remote-Zugriffe wird - soweit gesetzlich zulässig - keine Gewährleistung oder Haftung übernommen. Bei Fragen zur sicheren Einbindung unterstützen wir gerne.
+- Firewall-Regeln nach dem Prinzip „standardmäßig sperren, nur erforderliche Verbindungen freigeben“ einrichten und prüfen.
+- Netzwerkzugriffe auf die benötigten Geräte, Dienste und Ports begrenzen; bei Bedarf getrennte Netzsegmente bzw. VLANs verwenden.
+- Keine pauschalen Portfreigaben oder direkten Freigaben von App-Ports ins Internet einrichten.
+- Individuelle, starke Passwörter und angemessene Zugriffsrechte verwenden; Links und QR-Codes vertraulich behandeln.
+- Remote-Zugriffe nur bei Bedarf und zeitlich begrenzt aktivieren; temporäre Zugänge danach entfernen.
+- Sicherheitsupdates einspielen und Firewall-Regeln, Freigaben und Zugänge regelmäßig prüfen.
+- Das Schutzkonzept vor Inbetriebnahme mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abstimmen und dokumentieren.
+
+### Haftung für Tunnel und Remote-Zugriff
+
+Für Schäden im Zusammenhang mit der Nutzung des Tunnels bzw. Remote-Zugriffs wird, soweit gesetzlich zulässig, keine Haftung übernommen. Dies umfasst insbesondere Schäden durch unberechtigte Zugriffe, weitergegebene Zugangsdaten oder Links, Fehlkonfigurationen sowie fehlende oder unzureichende Firewall- und Schutzmaßnahmen. Der Betreiber ist für die Freigaben, den Zugriffsschutz und die sichere Nutzung des Tunnels verantwortlich.
+
+Unberührt bleiben die Haftung für Vorsatz und grobe Fahrlässigkeit, für Schäden aus der Verletzung von Leben, Körper oder Gesundheit sowie die zwingende Haftung nach Produkthaftungsrecht. Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten bleibt die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Gesetzliche Gewährleistungsrechte bleiben unberührt.
+
+Die vollständigen Hinweise stehen unter [Garantie & Haftung](../legal/warranty-liability.md).
 
 ## Prüfung nach Updates
 

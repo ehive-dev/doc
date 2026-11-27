@@ -1,5 +1,10 @@
 # Inbetriebnahme
 
+## Voraussetzung: Firewall und Schutzmaßnahmen
+
+Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Vor Inbetriebnahme müssen die Regeln und Freigaben mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abgestimmt und geprüft werden. Der Tunnel ersetzt keine Firewall. Verbindliche Maßnahmen und Haftungshinweise: [Garantie & Haftung](legal/warranty-liability.md#verbindliche-firewall-und-schutzmanahmen).
+
+
 ## Montage
 
 - Montage auf **Hutschiene**.

@@ -47,12 +47,14 @@ Empfehlung:
 
 ## Firewall und Netzwerkabgrenzung
 
-Bei Einsatz in kritischer Infrastruktur, produktiven Unternehmensnetzen, Energieanlagen oder Gebäudeautomation muss eHive One immer durch eine geeignete Firewall bzw. Netzwerksegmentierung vom übrigen Netz getrennt werden.
+**Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit auf den Einsatz abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Ein Tunnel ersetzt weder eine Firewall noch die erforderlichen Schutzmaßnahmen.**
 
-- Vor Inbetriebnahme mit der zuständigen IT-/OT-Administration bzw. dem Betreiber abstimmen.
-- Nur die tatsächlich benötigten Verbindungen freigeben.
-- App-Ports nicht pauschal in fremde Netze weiterleiten.
-- Remote-Zugriff nur über den vorgesehenen Tunnel Manager und nur bei Bedarf aktivieren.
-- Firewall-Regeln, VLANs, Routing und Freigaben dokumentieren.
+- Firewall-Regeln nach dem Prinzip „standardmäßig sperren, nur erforderliche Verbindungen freigeben“ einrichten und prüfen.
+- Netzwerkzugriffe auf die benötigten Geräte, Dienste und Ports begrenzen; bei Bedarf getrennte Netzsegmente bzw. VLANs verwenden.
+- Keine pauschalen Portfreigaben oder direkten Freigaben von App-Ports ins Internet einrichten.
+- Individuelle, starke Passwörter und angemessene Zugriffsrechte verwenden; Links und QR-Codes vertraulich behandeln.
+- Remote-Zugriffe nur bei Bedarf und zeitlich begrenzt aktivieren; temporäre Zugänge danach entfernen.
+- Sicherheitsupdates einspielen und Firewall-Regeln, Freigaben und Zugänge regelmäßig prüfen.
+- Das Schutzkonzept vor Inbetriebnahme mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abstimmen und dokumentieren.
 
-Für Schäden durch unsachgemäße Netzwerkintegration, fehlende Firewall oder fehlende Abstimmung mit der zuständigen Administration wird - soweit gesetzlich zulässig - keine Gewährleistung oder Haftung übernommen. Bei Fragen zur sicheren Einbindung unterstützen wir gerne.
+Für Schäden im Zusammenhang mit der Nutzung des Tunnels bzw. Remote-Zugriffs wird, soweit gesetzlich zulässig, keine Haftung übernommen. Die gesetzlichen Ausnahmen und die Haftung bei wesentlichen Vertragspflichten stehen unter [Garantie & Haftung](legal/warranty-liability.md#tunnel-und-remote-zugriff-haftung).

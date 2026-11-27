@@ -20,7 +20,7 @@ Empfehlung: nach Inbetriebnahme ändern.
 
 Lokal wird nur **HTTP** bereitgestellt. Für den Zugriff über das Internet ausschließlich die Remote-Lösung (Tunnel Manager) mit Zugriffsschutz verwenden.
 
-Zwischen eHive One und kritischer Infrastruktur oder produktiven Unternehmensnetzen muss eine Firewall bzw. geeignete Netzwerksegmentierung eingesetzt werden. Die Einbindung ist vor Inbetriebnahme mit der zuständigen IT-/OT-Administration bzw. dem Betreiber abzustimmen. Bei Fragen zur sicheren Einbindung unterstützen wir gerne.
+Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit abgestimmten Schutzmaßnahmen zwingend erforderlich, auch bei Nutzung des Tunnels. Netzwerksegmentierung ergänzt die Firewall. Die Einbindung ist vor Inbetriebnahme mit der zuständigen IT-/OT-Administration bzw. dem Betreiber abzustimmen. Die verbindlichen Maßnahmen und Haftungshinweise stehen unter [Garantie & Haftung](legal/warranty-liability.md#verbindliche-firewall-und-schutzmanahmen).
 
 ## Wie exportiere ich Daten aus WattRadar?
 

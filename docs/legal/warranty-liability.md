@@ -48,22 +48,22 @@ Unberührt bleiben zwingende gesetzliche Haftungsfälle, insbesondere:
 - Schäden aus der Verletzung von Leben, Körper oder Gesundheit
 - zwingende Haftung nach Produkthaftungsrecht
 
-## Kritische Infrastruktur und Firewall
+## Verbindliche Firewall- und Schutzmaßnahmen
 
-Beim Einsatz in kritischer Infrastruktur, produktiven Unternehmensnetzen, Energieanlagen, Gebäudeautomation oder anderen sicherheitsrelevanten Umgebungen muss eHive One immer durch geeignete Netzwerkmaßnahmen abgesichert werden.
+**Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit auf den Einsatz abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Ein Tunnel ersetzt weder eine Firewall noch die erforderlichen Schutzmaßnahmen.**
 
-Verbindliche Vorgaben:
+- Firewall-Regeln nach dem Prinzip „standardmäßig sperren, nur erforderliche Verbindungen freigeben“ einrichten und prüfen.
+- Netzwerkzugriffe auf die benötigten Geräte, Dienste und Ports begrenzen; bei Bedarf getrennte Netzsegmente bzw. VLANs verwenden.
+- Keine pauschalen Portfreigaben oder direkten Freigaben von App-Ports ins Internet einrichten.
+- Individuelle, starke Passwörter und angemessene Zugriffsrechte verwenden; Links und QR-Codes vertraulich behandeln.
+- Remote-Zugriffe nur bei Bedarf und zeitlich begrenzt aktivieren; temporäre Zugänge danach entfernen.
+- Sicherheitsupdates einspielen und Firewall-Regeln, Freigaben und Zugänge regelmäßig prüfen.
+- Das Schutzkonzept vor Inbetriebnahme mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abstimmen und dokumentieren.
 
-- Zwischen eHive One und kritischer Infrastruktur muss eine **Firewall** bzw. eine gleichwertige Netzwerksegmentierung eingesetzt werden.
-- Die Einbindung muss vor Inbetriebnahme mit der zuständigen IT-/OT-Administration bzw. dem Betreiber der Anlage abgestimmt werden.
-- Freigaben, Ports, Remote-Zugriffe, VLANs, Routing und Firewall-Regeln müssen dokumentiert und auf das notwendige Minimum beschränkt werden.
-- Remote-Zugriffe dürfen nur zeitlich und sachlich begrenzt aktiviert werden.
-- Der Betreiber ist für die Bewertung verantwortlich, ob der konkrete Einsatzort besondere Schutzmaßnahmen oder zusätzliche Freigaben erfordert.
+In kritischer Infrastruktur, produktiven Unternehmensnetzen, Energieanlagen und Gebäudeautomation sind zusätzlich die jeweiligen Schutzanforderungen und Freigaben des Betreibers einzuhalten. Netzwerksegmentierung ergänzt die Firewall; sie ersetzt die Firewall-Pflicht nicht.
 
-Für Schäden durch Einsatz in kritischer Infrastruktur ohne geeignete Firewall, ohne ausreichende Netzwerksegmentierung oder ohne Abstimmung mit der zuständigen Administration wird - soweit gesetzlich zulässig - keine Gewährleistung oder Haftung übernommen.
+## Tunnel und Remote-Zugriff: Haftung
 
-Bei Fragen zur sicheren Einbindung, Firewall-Regeln oder Netztrennung unterstützen wir gerne.
+Für Schäden im Zusammenhang mit der Nutzung des Tunnels bzw. Remote-Zugriffs wird, soweit gesetzlich zulässig, keine Haftung übernommen. Dies umfasst insbesondere Schäden durch unberechtigte Zugriffe, weitergegebene Zugangsdaten oder Links, Fehlkonfigurationen sowie fehlende oder unzureichende Firewall- und Schutzmaßnahmen. Der Betreiber ist für die Freigaben, den Zugriffsschutz und die sichere Nutzung des Tunnels verantwortlich.
 
-## Remote-Zugriff
-
-Wenn Remote-Zugriff (Tunnel) aktiviert wird, liegt die Verantwortung für Freigaben, Zugriffsschutz und die sichere Weitergabe von Links/QR-Codes beim Betreiber.
+Unberührt bleiben die Haftung für Vorsatz und grobe Fahrlässigkeit, für Schäden aus der Verletzung von Leben, Körper oder Gesundheit sowie die zwingende Haftung nach Produkthaftungsrecht. Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten bleibt die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Gesetzliche Gewährleistungsrechte bleiben unberührt.

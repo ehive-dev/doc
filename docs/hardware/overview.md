@@ -12,6 +12,12 @@
 
 ![eHive One Gesamtansicht](../assets/images/ehive-one-overview.webp)
 
+### eHive One mit evcc auf dem iPhone
+
+![eHive One neben zwei iPhone-Ansichten von evcc. Links zeigt evcc den Ladevorgang, rechts die Solarprognose und den Strompreis.](../assets/images/ehive-one-evcc-ios.webp)
+
+Die Ladeübersicht zeigt Ladeleistung und Ladestand. Die Prognose zeigt die erwartete Solarproduktion und den Verlauf des Strompreises. Die abgebildeten Beispielwerte stammen aus den [mobilen Ansichten von evcc](https://evcc.io/).
+
 ### QR mit USB-C
 
 ![eHive One Frontansicht](../assets/images/ehive-one-front.webp)

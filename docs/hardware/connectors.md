@@ -12,7 +12,7 @@ Die folgenden Fotoansichten zeigen die Position der Schnittstellen am Gerät.
 
 ![eHive One Anschlussseite Ethernet und Versorgung](../assets/images/ehive-one-ethernet-power.webp)
 
-### RJ45, 12-30 V DC, NetMode Taster + LED
+### RS485 und Digitaleingänge
 
 ![eHive One Anschlussseite RS485 und DI](../assets/images/ehive-one-rs485-di.webp)
 

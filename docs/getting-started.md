@@ -4,19 +4,7 @@
 
 Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Firewall mit abgestimmten Schutzmaßnahmen zwingend erforderlich. Dies gilt auch bei Nutzung des Tunnel Managers. Vor Inbetriebnahme müssen die Regeln und Freigaben mit dem Betreiber bzw. der zuständigen IT-/OT-Administration abgestimmt und geprüft werden. Der Tunnel ersetzt keine Firewall. Verbindliche Maßnahmen und Haftungshinweise: [Garantie & Haftung](legal/warranty-liability.md#verbindliche-firewall-und-schutzmanahmen).
 
-
-!!! info "Videoanleitung für Endnutzer"
-    [eHive One mit SmartHub und evcc einrichten – Teil 1 (YouTube, 6:10 Min.)](https://www.youtube.com/watch?v=zfNJP1pp494)
-
-    Wir zeigen die erste Inbetriebnahme vom QR-Code bis zur Sicherung und Abnahme. Die Messwerte der Beispielanlage sind simuliert. Arbeiten im Zählerschrank übernimmt eine Elektrofachkraft.
-
-    **Direkt zum passenden Schritt**
-
-    - [01:09 – QR-Code scannen und Endnutzer auswählen](https://www.youtube.com/watch?v=zfNJP1pp494&t=69s)
-    - [02:21 – evcc zum ersten Mal starten](https://www.youtube.com/watch?v=zfNJP1pp494&t=141s)
-    - [02:43 – Hausbatterie, PV-Anlage und Netzzähler hinzufügen](https://www.youtube.com/watch?v=zfNJP1pp494&t=163s)
-    - [03:13 – Wallbox einrichten](https://www.youtube.com/watch?v=zfNJP1pp494&t=193s)
-    - [05:22 – Einstellungen lokal und auf dem USB-Stick sichern](https://www.youtube.com/watch?v=zfNJP1pp494&t=322s)
+Unsere [Video-Tutorials zur Inbetriebnahme](https://www.ehiv3.de/videos.html) findest du auf der eHive-Website.
 
 ## Montage
 

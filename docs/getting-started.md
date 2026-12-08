@@ -6,17 +6,17 @@ Für den Betrieb von eHive One ist immer eine geeignete, aktiv konfigurierte Fir
 
 
 !!! info "Videoanleitung für Endnutzer"
-    [eHive One mit SmartHub und evcc einrichten – Teil 1 (YouTube, 6:11 Min.)](https://www.youtube.com/watch?v=9cJePMHWtKk)
+    [eHive One mit SmartHub und evcc einrichten – Teil 1 (YouTube, 6:10 Min.)](https://www.youtube.com/watch?v=zfNJP1pp494)
 
     Wir zeigen die erste Inbetriebnahme vom QR-Code bis zur Sicherung und Abnahme. Die Messwerte der Beispielanlage sind simuliert. Arbeiten im Zählerschrank übernimmt eine Elektrofachkraft.
 
     **Direkt zum passenden Schritt**
 
-    - [01:11 – QR-Code scannen und Endnutzer auswählen](https://www.youtube.com/watch?v=9cJePMHWtKk&t=71s)
-    - [02:23 – evcc zum ersten Mal starten](https://www.youtube.com/watch?v=9cJePMHWtKk&t=143s)
-    - [02:45 – Hausbatterie, PV-Anlage und Netzzähler hinzufügen](https://www.youtube.com/watch?v=9cJePMHWtKk&t=165s)
-    - [03:15 – Wallbox einrichten](https://www.youtube.com/watch?v=9cJePMHWtKk&t=195s)
-    - [05:22 – Einstellungen lokal und auf dem USB-Stick sichern](https://www.youtube.com/watch?v=9cJePMHWtKk&t=322s)
+    - [01:09 – QR-Code scannen und Endnutzer auswählen](https://www.youtube.com/watch?v=zfNJP1pp494&t=69s)
+    - [02:21 – evcc zum ersten Mal starten](https://www.youtube.com/watch?v=zfNJP1pp494&t=141s)
+    - [02:43 – Hausbatterie, PV-Anlage und Netzzähler hinzufügen](https://www.youtube.com/watch?v=zfNJP1pp494&t=163s)
+    - [03:13 – Wallbox einrichten](https://www.youtube.com/watch?v=zfNJP1pp494&t=193s)
+    - [05:22 – Einstellungen lokal und auf dem USB-Stick sichern](https://www.youtube.com/watch?v=zfNJP1pp494&t=322s)
 
 ## Montage
 

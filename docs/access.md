@@ -9,6 +9,8 @@ Zugriff erfolgt über das zentrale Dashboard **SmartHub**. Einzelne App-Ports si
 - `http://ehiveone.local/`
 - `http://<IP-ADRESSE>/`
 
+Je nach [Startansicht](software/smarthub.md#startansicht-wahlen) öffnest du deine Apps über die linke Seitenleiste oder in evcc über **Mehr → SmartHub**. Mit `http://ehiveone.local/?hub=1` erreichst du SmartHub direkt.
+
 Wenn `ehiveone.local` nicht funktioniert:
 
 - IP in Router-/DHCP-Liste ermitteln
@@ -38,6 +40,8 @@ Die Schnittstelle ist als halbduplex RS485 mit Auto-Direction ausgeführt. Detai
 
 - Benutzer: `admin`
 - Passwort: wird bei der Integration geändert bzw. durch das Gerätepasswort ersetzt.
+
+Bei getrennten Anmeldungen gilt für evcc weiterhin das evcc-Passwort. [So prüfst du die Zugänge und führst die Passwörter auf Wunsch zusammen.](software/smarthub.md#passwort-andern)
 
 Empfehlung:
 

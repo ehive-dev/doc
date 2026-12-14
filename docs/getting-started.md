@@ -40,13 +40,13 @@ Netzteil-Empfehlung:
    - bei Fehlkonfiguration `NetMode` verwenden (siehe *Software → NetMode (Netzwerk-Taster)*)
 4. Login:
    - Benutzer: `admin`
-   - Passwort: (wurde bei der Integration geändert)
+   - Verwende das bei der Einrichtung festgelegte eHive-Passwort. Bei der Ersteinrichtung fordert dich SmartHub gegebenenfalls auf, ein neues Passwort festzulegen. [Welches Passwort gilt für evcc?](software/smarthub.md#passwort-andern)
 
 > Hinweis: `NetMode` setzt die Zugangspasswörter zurück und startet das Gerät neu. Der Ablauf dauert ca. 1 Minute.
 
 ## Erste Schritte nach Login
 
-1. **Passwort ändern** (`SmartHub -> Einstellungen`).
+1. Öffne die **eHive-Einstellungen** in der linken Seitenleiste. Unter **Darstellung → Startansicht** kannst du [zwischen SmartHub und evcc Hub wählen](software/smarthub.md#startansicht-wahlen). Unter **Zugänge** kannst du dein Passwort ändern.
 2. Optional: Hostname anpassen.
 3. Optional: Netzwerk (DHCP/Statisch) konfigurieren.
 4. Bei Bedarf: Remote-Zugriff über Tunnel Manager einrichten (für Installateure/Service). Für den Zugang wird das Admin-Passwort benötigt.
